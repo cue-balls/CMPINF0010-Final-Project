@@ -1,5 +1,6 @@
 # The Best Neighborhood in Pittsburgh
 
+Team Name: Group15
 We use WPRDC open data to rank all 90 Pittsburgh neighborhoods by how easy it is to get around and go outside.
 
 **Canvas group:** Final Project Group 15
